@@ -1,0 +1,13 @@
+
+
+#env
+.env
+#vs code
+.vscode/
+.venv/
+
+__pycache__
+
+#yaml
+
+config.yaml
